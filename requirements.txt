@@ -1,0 +1,5 @@
+pandas
+nltk
+pymorphy3
+numpy
+sklearn
